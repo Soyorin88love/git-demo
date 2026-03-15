@@ -4,7 +4,7 @@
         <div class="container">
             <div class="title">
                 <h3>手机号登录</h3>
-                <p>未注册手机号登录后自动注册</p>
+                <p>---未注册手机号登录后自动注册</p>
             </div>
 
             <div width="500" class="form">
