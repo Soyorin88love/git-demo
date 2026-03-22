@@ -6,7 +6,7 @@
   </div>
 </template>
 <script>
-
+console.log("qqqqq");
 </script>
 
 <style></style>
